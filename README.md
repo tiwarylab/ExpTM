@@ -9,7 +9,7 @@ applied to the **Lattice Gas model** in the grand canonical (μVT) ensemble.
 
 ### Lattice Gas (μVT)
 
-The grand canonical implementation uses temperature (T) and chemical potential (\mu) as thermodynamic control variables. The main workflow is provided in `GC_original.ipynb`, `GC_original.py`, and `GC_ising_code.ipynb`.
+The grand canonical implementation uses temperature (T) and chemical potential (\mu) as thermodynamic control variables. The main workflow is provided in `GC_original.ipynb`, `GC_original.py`, and `GC_ising_code.ipynb`. The Google Colab code generates a limited number of samples/data. To reproduce the full results, please run the script located at `paper_origianl_figure_25_by_25_heatmap/GC_Lattice_gas/GC_original_time.py`. 
 
 ### CO₂ (NPT)
 
