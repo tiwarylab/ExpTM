@@ -1,0 +1,16 @@
+/jet/home/slee1/.local/lib/python3.8/site-packages/torch/nn/modules/conv.py:456: UserWarning: Plan failed with a cudnnException: CUDNN_BACKEND_EXECUTION_PLAN_DESCRIPTOR: cudnnFinalize Descriptor Failed cudnn_status: CUDNN_STATUS_NOT_SUPPORTED (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:919.)
+  return F.conv2d(input, weight, bias, self.stride,
+/jet/home/slee1/.local/lib/python3.8/site-packages/torch/autograd/graph.py:744: UserWarning: Plan failed with a cudnnException: CUDNN_BACKEND_EXECUTION_PLAN_DESCRIPTOR: cudnnFinalize Descriptor Failed cudnn_status: CUDNN_STATUS_NOT_SUPPORTED (Triggered internally at ../aten/src/ATen/native/cudnn/Conv_v8.cpp:919.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+(10000, 3, 20, 20)
+(10000, 3, 20, 20)
+epoch: 0 | train loss: 0.197
+epoch: 1 | train loss: 0.069
+epoch: 2 | train loss: 0.056
+epoch: 3 | train loss: 0.052
+epoch: 4 | train loss: 0.045
+Total training time = 83.947 seconds
+-2.5
+0.0
+2.5
+Total runtime = 13715.457 seconds
